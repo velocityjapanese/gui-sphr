@@ -331,5 +331,42 @@
       }
     ],
     "timestamp": "2026-11-27T18:01:55.403083+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261128_163426.mp4",
+    "youtube_id": "BvVAig-bOSU",
+    "youtube_url": "https://youtu.be/BvVAig-bOSU",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Cantilena of the Starless Sea · Original Cinematic (HD)",
+    "piece_title": "Cantilena of the Starless Sea",
+    "seed": 1880939807,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Return"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-11-28T16:52:00.271460+00:00"
   }
 ]
