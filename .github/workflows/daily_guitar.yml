@@ -204,7 +204,7 @@ jobs:
           fi
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add published_videos.json
+          git add published_videos.json published_shorts.json
           if git diff --cached --quiet; then
             echo "No changes to published_videos.json to commit."
           else

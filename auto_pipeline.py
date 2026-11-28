@@ -408,6 +408,26 @@ def run_pipeline(minutes=15, force_yt=None, dry_run=False, video_path=None):
             if yt_video_id:
                 set_video_thumbnail(yt_video_id, thumb_path)
                 print(f"🎉 SUCCESS! Published to YouTube: https://youtu.be/{yt_video_id}")
+
+                # Daily Shorts: cut 2 vertical edits from this long-form and
+                # schedule them at fixed UTC slots. A Shorts failure must not
+                # take down the long-form publication that already succeeded.
+                try:
+                    from shorts import generate_and_upload as publish_daily_shorts
+                    shorts_results = publish_daily_shorts(
+                        video_path,
+                        longform_id=yt_video_id,
+                        song_title=song_title,
+                        chapters=chapters,
+                        count=int(os.getenv("SHORTS_PER_DAY", "2")),
+                    )
+                    for _sr in shorts_results:
+                        if _sr.get("video_id"):
+                            print(f"[SHORTS] Scheduled: https://youtu.be/{_sr['video_id']} at {_sr.get('publish_at')}")
+                        elif _sr.get("error"):
+                            print(f"[SHORTS] FAILED: {_sr['error']}")
+                except Exception as e_shorts:
+                    print(f"[SHORTS NOTE] Shorts step error: {e_shorts}")
         except Exception as e:
             print(f"[YOUTUBE NOTE] YouTube upload error: {e}")
     else:
