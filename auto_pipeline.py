@@ -401,6 +401,7 @@ def run_pipeline(minutes=15, force_yt=None, dry_run=False, video_path=None):
     # Step 5: Upload to Platforms
     # YouTube Upload (daily, one original suite per run)
     yt_video_id = None
+    shorts_failed = False
     if upload_yt:
         print(f"\n>>> [4/5] Uploading to YouTube ({CHANNEL_NAME})...")
         try:
@@ -426,8 +427,10 @@ def run_pipeline(minutes=15, force_yt=None, dry_run=False, video_path=None):
                             print(f"[SHORTS] Scheduled: https://youtu.be/{_sr['video_id']} at {_sr.get('publish_at')}")
                         elif _sr.get("error"):
                             print(f"[SHORTS] FAILED: {_sr['error']}")
+                            shorts_failed = True
                 except Exception as e_shorts:
                     print(f"[SHORTS NOTE] Shorts step error: {e_shorts}")
+                    shorts_failed = True
         except Exception as e:
             print(f"[YOUTUBE NOTE] YouTube upload error: {e}")
     else:
@@ -469,6 +472,11 @@ def run_pipeline(minutes=15, force_yt=None, dry_run=False, video_path=None):
         raise SystemExit(
             "[ERROR] YouTube upload was due this run but did not succeed. "
             "Failing the job so nobody assumes a video was published."
+        )
+    if upload_yt and shorts_failed:
+        raise SystemExit(
+            "[ERROR] The long-form published, but the Shorts step failed. "
+            "See the [SHORTS] lines above; no silent missing Shorts."
         )
     return True
 
