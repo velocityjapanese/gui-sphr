@@ -59,7 +59,7 @@ STAGE_CROP = (80, 0, 940, 718)
 DEFAULT_COUNT = int(os.getenv("SHORTS_PER_DAY", "2"))
 
 # UTC publish slots, in order. Scheduled via status.publishAt.
-PUBLISH_SLOTS_UTC = [(12, 0), (18, 0), (21, 0)]
+PUBLISH_SLOTS_UTC = [(12, 0), (15, 0), (18, 0), (21, 0)]
 SCHEDULE_MIN_LEAD_MIN = 20
 
 SHORT_SECONDS = 15
@@ -172,12 +172,12 @@ def next_publish_slots(count, now=None):
     slots = []
     day = now.date()
     for _ in range(8):
-        for hour, minute in PUBLISH_SLOTS_UTC[:count]:
+        for hour, minute in PUBLISH_SLOTS_UTC:
             slot = datetime(day.year, day.month, day.day, hour, minute, tzinfo=timezone.utc)
             if slot > now + timedelta(minutes=SCHEDULE_MIN_LEAD_MIN):
                 slots.append(slot)
-        if len(slots) >= count:
-            break
+                if len(slots) >= count:
+                    return slots
         day = day + timedelta(days=1)
     return slots[:count]
 
