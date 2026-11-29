@@ -53,7 +53,7 @@ CHANNEL_NAME = "GuitarSpheric"
 
 # Crop of the long-form stage (1920x1080) used for the instrument panel.
 # x, y, w, h - keeps the full instrument and drops the channel logo.
-STAGE_CROP = (0, 0, 960, 1080)
+STAGE_CROP = (80, 0, 940, 718)
 
 # Shorts per day. 2 is the safe default; the user can set 3 per channel.
 DEFAULT_COUNT = int(os.getenv("SHORTS_PER_DAY", "2"))
@@ -212,16 +212,25 @@ def render_short(video_path, offset, out_path, dry_run=False):
     qx, qy, qw, qh = SCORE_PANEL
     frames = SHORT_SECONDS * FPS
     sx, sy, sw, sh = SCORE_CROP
+    ix, iy, iw, ih = STAGE_CROP
+    inst_w = int(round(iw * ph / ih / 2.0) * 2)
 
+    # The instrument is cut from the long-form *video*, not a still, so the
+    # note badges, string glow and camera drift keep moving exactly as they
+    # do in the long-form. delogo removes the small channel logo baked into
+    # the long-form's top-left corner.
     filters = (
+        f"[0:v]delogo=x=8:y=28:w=320:h=76,"
+        f"crop={iw}:{ih}:{ix}:{iy},scale={inst_w}:{ph},"
+        f"zoompan=z='1+0.03*on/{frames}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':"
+        f"d=1:s={inst_w}x{ph}:fps={FPS},setsar=1[inst];"
         f"[0:v]crop={sw}:{sh}:{sx}:{sy},"
         f"zoompan=z={SCORE_SCALE}:x='(iw-iw/zoom)*on/{frames}*0.15':y='0':"
         f"d=1:s={qw}x{qh}:fps={FPS},setsar=1[score];"
         f"[1:v]scale=1080:1920,setsar=1[bg];"
-        f"[2:v]scale={pw}:{ph}:force_original_aspect_ratio=decrease,setsar=1[inst];"
         f"[bg][inst]overlay=x={px}+({pw}-w)/2:y={py}+({ph}-h)/2:shortest=1[t1];"
         f"[t1][score]overlay=x={qx}:y={qy}:shortest=1[t2];"
-        f"[t2][3:v]overlay=0:0:shortest=1,format=yuv420p[v];"
+        f"[t2][2:v]overlay=0:0:shortest=1,format=yuv420p[v];"
         f"[0:a]afade=t=in:st=0:d=0.4,afade=t=out:st={SHORT_SECONDS - 0.6}:d=0.6[a]"
     )
 
@@ -229,7 +238,6 @@ def render_short(video_path, offset, out_path, dry_run=False):
         _ffmpeg(), "-y", "-hide_banner", "-loglevel", "error",
         "-ss", f"{offset:.2f}", "-t", str(SHORT_SECONDS), "-i", str(video_path),
         "-loop", "1", "-i", str(BACKGROUND_PNG),
-        "-loop", "1", "-i", str(STAGE_PNG),
         "-loop", "1", "-i", str(FRAME_PNG),
         "-filter_complex", filters,
         "-map", "[v]", "-map", "[a]",
@@ -309,8 +317,8 @@ def generate_and_upload(video_path, longform_id=None, song_title="", chapters=No
     video_path = Path(video_path)
     if not video_path.exists():
         raise FileNotFoundError(video_path)
-    if not FRAME_PNG.exists() or not BACKGROUND_PNG.exists() or not STAGE_PNG.exists():
-        raise FileNotFoundError("Missing assets/shorts/frame.png, bg.png or stage.png")
+    if not FRAME_PNG.exists() or not BACKGROUND_PNG.exists():
+        raise FileNotFoundError("Missing assets/shorts/frame.png or bg.png")
 
     count = max(1, min(3, int(count or DEFAULT_COUNT)))
     duration = _ffprobe_duration(video_path) or 0
