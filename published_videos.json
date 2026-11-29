@@ -368,5 +368,42 @@
       }
     ],
     "timestamp": "2026-11-28T16:52:00.271460+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261129_164109.mp4",
+    "youtube_id": "6uI-s6MUdVY",
+    "youtube_url": "https://youtu.be/6uI-s6MUdVY",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Reverie for the Tidal Glass · Original Cinematic Guitar (1080p HD)",
+    "piece_title": "Reverie for the Tidal Glass",
+    "seed": 963269931,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:54",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Stillness"
+      },
+      {
+        "time": "10:36",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:39",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-11-29T16:51:53.682213+00:00"
   }
 ]
