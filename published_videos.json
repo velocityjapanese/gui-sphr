@@ -405,5 +405,42 @@
       }
     ],
     "timestamp": "2026-11-29T16:51:53.682213+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261130_204355.mp4",
+    "youtube_id": "AXOfAZiy7oE",
+    "youtube_url": "https://youtu.be/AXOfAZiy7oE",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Aubade in the Drowned Garden · Original Cinematic Music",
+    "piece_title": "Aubade in the Drowned Garden",
+    "seed": 2027747527,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Return"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-11-30T21:02:14.358151+00:00"
   }
 ]
