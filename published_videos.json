@@ -442,5 +442,42 @@
       }
     ],
     "timestamp": "2026-11-30T21:02:14.358151+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261202_051859.mp4",
+    "youtube_id": "uUA-lgWd16U",
+    "youtube_url": "https://youtu.be/uUA-lgWd16U",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Hymn in the Pale Horizon · Original Cinematic (1080p HD)",
+    "piece_title": "Hymn in the Pale Horizon",
+    "seed": 8556500,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Embers"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Return"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-02T05:30:45.968518+00:00"
   }
 ]
