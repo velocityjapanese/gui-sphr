@@ -479,5 +479,42 @@
       }
     ],
     "timestamp": "2026-12-02T05:30:45.968518+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261203_094431.mp4",
+    "youtube_id": "oBVW1H_ztbM",
+    "youtube_url": "https://youtu.be/oBVW1H_ztbM",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Solace upon the Silent Forest",
+    "piece_title": "Solace upon the Silent Forest",
+    "seed": 935122261,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Return"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:40",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "07:57",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:55",
+        "title": "V. Drift"
+      },
+      {
+        "time": "12:53",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-03T09:58:04.912606+00:00"
   }
 ]
