@@ -516,5 +516,42 @@
       }
     ],
     "timestamp": "2026-12-03T09:58:04.912606+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261204_163651.mp4",
+    "youtube_id": "ycOnL0nUYZg",
+    "youtube_url": "https://youtu.be/ycOnL0nUYZg",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Prelude beneath the Distant Bells",
+    "piece_title": "Prelude beneath the Distant Bells",
+    "seed": 1259998831,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Drift"
+      },
+      {
+        "time": "02:55",
+        "title": "II. Horizon"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "12:54",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-04T16:47:35.269894+00:00"
   }
 ]
