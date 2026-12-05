@@ -553,5 +553,42 @@
       }
     ],
     "timestamp": "2026-12-04T16:47:35.269894+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261205_164534.mp4",
+    "youtube_id": "Dj9kxB-sXcQ",
+    "youtube_url": "https://youtu.be/Dj9kxB-sXcQ",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Romanza in the Sleeping Garden · Original Cinematic Suite",
+    "piece_title": "Romanza in the Sleeping Garden",
+    "seed": 1699517368,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Cascade"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Return"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-05T17:03:55.416022+00:00"
   }
 ]
