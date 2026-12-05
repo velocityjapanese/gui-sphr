@@ -88,7 +88,7 @@ CREDIT = (
 SCORE_CROP = (960, 32, 900, 520)  # cream score card in the 16:9 render
 SCORE_PANEL = (42, 1112, 996, 572)
 STAGE_PANEL = (42, 322, 996, 736)
-SCORE_SCALE = 1.40  # oversized so the score can pan inside the panel
+SCORE_SCALE = 1.00  # full score card height visible; the sheet scrolls itself
 
 
 # ---------------------------------------------------------------------------
