@@ -590,5 +590,42 @@
       }
     ],
     "timestamp": "2026-12-05T17:03:55.416022+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261206_164630.mp4",
+    "youtube_id": "XvX_Yen7o00",
+    "youtube_url": "https://youtu.be/XvX_Yen7o00",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Etude of the Amber Dusk · Original Cinematic Music",
+    "piece_title": "Etude of the Amber Dusk",
+    "seed": 1641414657,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Ascent"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Awakening"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-06T17:04:18.372159+00:00"
   }
 ]
