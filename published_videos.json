@@ -627,5 +627,42 @@
       }
     ],
     "timestamp": "2026-12-06T17:04:18.372159+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261207_211805.mp4",
+    "youtube_id": "UgqMy_YrX50",
+    "youtube_url": "https://youtu.be/UgqMy_YrX50",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Nocturne upon the Evening Star",
+    "piece_title": "Nocturne upon the Evening Star",
+    "seed": 1027740683,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Reverie"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Snowfall"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-07T21:28:57.760484+00:00"
   }
 ]
