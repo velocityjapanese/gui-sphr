@@ -664,5 +664,42 @@
       }
     ],
     "timestamp": "2026-12-07T21:28:57.760484+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261208_200208.mp4",
+    "youtube_id": "XiZ8wkPpLhQ",
+    "youtube_url": "https://youtu.be/XiZ8wkPpLhQ",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Interlude for the Distant Bells",
+    "piece_title": "Interlude for the Distant Bells",
+    "seed": 218481759,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Snowfall"
+      },
+      {
+        "time": "02:54",
+        "title": "II. Dusk"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:36",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:39",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-12-08T20:16:45.819101+00:00"
   }
 ]
