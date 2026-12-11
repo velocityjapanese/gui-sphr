@@ -738,5 +738,42 @@
       }
     ],
     "timestamp": "2026-12-09T23:18:43.122098+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261211_005949.mp4",
+    "youtube_id": "GGOPg2EH88E",
+    "youtube_url": "https://youtu.be/GGOPg2EH88E",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Nocturne in the Sleeping Stars",
+    "piece_title": "Nocturne in the Sleeping Stars",
+    "seed": 724672277,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Snowfall"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-11T01:14:30.310145+00:00"
   }
 ]
