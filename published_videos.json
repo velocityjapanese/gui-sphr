@@ -775,5 +775,42 @@
       }
     ],
     "timestamp": "2026-12-11T01:14:30.310145+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261212_010407.mp4",
+    "youtube_id": "WxqGkGTgiFk",
+    "youtube_url": "https://youtu.be/WxqGkGTgiFk",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Idyll in the Gentle Tide · Original Cinematic (1080p HD)",
+    "piece_title": "Idyll in the Gentle Tide",
+    "seed": 974262123,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Tide"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Cascade"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-12T01:15:21.110343+00:00"
   }
 ]
