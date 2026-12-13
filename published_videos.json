@@ -849,5 +849,42 @@
       }
     ],
     "timestamp": "2026-12-12T23:49:06.370303+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261213_232624.mp4",
+    "youtube_id": "Z2rQ4nNyG6s",
+    "youtube_url": "https://youtu.be/Z2rQ4nNyG6s",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Idyll beyond the Northern Lights",
+    "piece_title": "Idyll beyond the Northern Lights",
+    "seed": 891055065,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Tide"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Reverie"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Drift"
+      }
+    ],
+    "timestamp": "2026-12-13T23:40:09.599547+00:00"
   }
 ]
