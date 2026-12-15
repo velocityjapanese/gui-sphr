@@ -886,5 +886,42 @@
       }
     ],
     "timestamp": "2026-12-13T23:40:09.599547+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261215_042205.mp4",
+    "youtube_id": "9BwqDgiTIHQ",
+    "youtube_url": "https://youtu.be/9BwqDgiTIHQ",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Hymn beneath the Silver Rain · Original Cinematic Guitar (1080p HD)",
+    "piece_title": "Hymn beneath the Silver Rain",
+    "seed": 1824055909,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Ascent"
+      },
+      {
+        "time": "02:45",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:25",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Tide"
+      },
+      {
+        "time": "12:48",
+        "title": "VI. Horizon"
+      }
+    ],
+    "timestamp": "2026-12-15T04:33:11.104295+00:00"
   }
 ]
