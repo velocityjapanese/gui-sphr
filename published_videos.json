@@ -923,5 +923,42 @@
       }
     ],
     "timestamp": "2026-12-15T04:33:11.104295+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261216_032409.mp4",
+    "youtube_id": "w5fOu_UbN_M",
+    "youtube_url": "https://youtu.be/w5fOu_UbN_M",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Etude upon the Northern Lights · Original Cinematic (HD)",
+    "piece_title": "Etude upon the Northern Lights",
+    "seed": 267883004,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Reverie"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Return"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-12-16T03:35:23.031734+00:00"
   }
 ]
