@@ -960,5 +960,42 @@
       }
     ],
     "timestamp": "2026-12-16T03:35:23.031734+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261216_183656.mp4",
+    "youtube_id": "JboxbZ-F4cQ",
+    "youtube_url": "https://youtu.be/JboxbZ-F4cQ",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Calm Acoustic Guitar & Piano | Interlude in the Silent Forest · Original Cinematic (HD)",
+    "piece_title": "Interlude in the Silent Forest",
+    "seed": 1193175314,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Radiance"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-16T18:48:49.618924+00:00"
   }
 ]
