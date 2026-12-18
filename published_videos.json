@@ -1034,5 +1034,42 @@
       }
     ],
     "timestamp": "2026-12-17T15:01:29.195966+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261218_143800.mp4",
+    "youtube_id": "HaiELJj7g3M",
+    "youtube_url": "https://youtu.be/HaiELJj7g3M",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Romanza of the Snowfall · Original Cinematic Suite",
+    "piece_title": "Romanza of the Snowfall",
+    "seed": 2074907749,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:54",
+        "title": "II. Cascade"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Return"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Snowfall"
+      },
+      {
+        "time": "10:36",
+        "title": "V. Drift"
+      },
+      {
+        "time": "12:39",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-18T14:53:13.360528+00:00"
   }
 ]
