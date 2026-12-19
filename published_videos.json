@@ -1071,5 +1071,42 @@
       }
     ],
     "timestamp": "2026-12-18T14:53:13.360528+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261219_134653.mp4",
+    "youtube_id": "uxPYN9nfymM",
+    "youtube_url": "https://youtu.be/uxPYN9nfymM",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Lullaby of the Starless Sea · Original Cinematic Guitar (1080p HD)",
+    "piece_title": "Lullaby of the Starless Sea",
+    "seed": 1904799675,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-12-19T14:00:56.090312+00:00"
   }
 ]
