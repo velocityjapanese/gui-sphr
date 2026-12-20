@@ -1108,5 +1108,42 @@
       }
     ],
     "timestamp": "2026-12-19T14:00:56.090312+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261220_140030.mp4",
+    "youtube_id": "C1NDnWJWddo",
+    "youtube_url": "https://youtu.be/C1NDnWJWddo",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Nocturne of the Northern Lights",
+    "piece_title": "Nocturne of the Northern Lights",
+    "seed": 1612705199,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Drift"
+      }
+    ],
+    "timestamp": "2026-12-20T14:18:35.154970+00:00"
   }
 ]
