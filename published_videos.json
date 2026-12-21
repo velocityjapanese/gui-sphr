@@ -1145,5 +1145,42 @@
       }
     ],
     "timestamp": "2026-12-20T14:18:35.154970+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261221_172857.mp4",
+    "youtube_id": "hlGxxWi0c2c",
+    "youtube_url": "https://youtu.be/hlGxxWi0c2c",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Solace beyond the Sleeping Garden",
+    "piece_title": "Solace beyond the Sleeping Garden",
+    "seed": 2005531984,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Return"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Snowfall"
+      }
+    ],
+    "timestamp": "2026-12-21T17:40:06.586075+00:00"
   }
 ]
