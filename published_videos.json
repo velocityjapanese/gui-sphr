@@ -1219,5 +1219,42 @@
       }
     ],
     "timestamp": "2026-12-22T15:42:37.218815+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261223_152718.mp4",
+    "youtube_id": "MN6oEiqWqFc",
+    "youtube_url": "https://youtu.be/MN6oEiqWqFc",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Evensong of the Northern Lights",
+    "piece_title": "Evensong of the Northern Lights",
+    "seed": 500920453,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:54",
+        "title": "II. Dusk"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Snowfall"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Stillness"
+      },
+      {
+        "time": "10:36",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "12:39",
+        "title": "VI. Drift"
+      }
+    ],
+    "timestamp": "2026-12-23T15:41:19.846054+00:00"
   }
 ]
