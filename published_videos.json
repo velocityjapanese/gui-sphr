@@ -1256,5 +1256,42 @@
       }
     ],
     "timestamp": "2026-12-23T15:41:19.846054+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261224_152115.mp4",
+    "youtube_id": "5zvw6xrdHuc",
+    "youtube_url": "https://youtu.be/5zvw6xrdHuc",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Cantilena for the Endless Blue",
+    "piece_title": "Cantilena for the Endless Blue",
+    "seed": 499093590,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Ascent"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-24T15:36:03.214067+00:00"
   }
 ]
