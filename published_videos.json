@@ -1293,5 +1293,42 @@
       }
     ],
     "timestamp": "2026-12-24T15:36:03.214067+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261225_152505.mp4",
+    "youtube_id": "zMxB6eqnpO4",
+    "youtube_url": "https://youtu.be/zMxB6eqnpO4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Ballad beyond the Snowfall · Original Cinematic (1080p HD)",
+    "piece_title": "Ballad beyond the Snowfall",
+    "seed": 1997588053,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Awakening"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Reverie"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Tide"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-25T15:46:08.549764+00:00"
   }
 ]
