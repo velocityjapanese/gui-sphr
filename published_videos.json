@@ -1330,5 +1330,42 @@
       }
     ],
     "timestamp": "2026-12-25T15:46:08.549764+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261226_143810.mp4",
+    "youtube_id": "ZXZLo2Hurvk",
+    "youtube_url": "https://youtu.be/ZXZLo2Hurvk",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Guitar & Piano | Solace upon the Quiet Dawn · Original Cinematic (1080p HD)",
+    "piece_title": "Solace upon the Quiet Dawn",
+    "seed": 316942138,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Return"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Dusk"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Embers"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Reverie"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-26T14:56:18.745034+00:00"
   }
 ]
