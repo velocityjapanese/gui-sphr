@@ -1367,5 +1367,42 @@
       }
     ],
     "timestamp": "2026-12-26T14:56:18.745034+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261227_150012.mp4",
+    "youtube_id": "RdsXR0rAZBY",
+    "youtube_url": "https://youtu.be/RdsXR0rAZBY",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Pastorale beneath the Gentle Tide",
+    "piece_title": "Pastorale beneath the Gentle Tide",
+    "seed": 375040150,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-27T15:15:12.467993+00:00"
   }
 ]
