@@ -1478,5 +1478,42 @@
       }
     ],
     "timestamp": "2026-12-29T16:28:30.737177+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20261230_154400.mp4",
+    "youtube_id": "HR8evlH-SzE",
+    "youtube_url": "https://youtu.be/HR8evlH-SzE",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Nocturne beneath the Silver Rain",
+    "piece_title": "Nocturne beneath the Silver Rain",
+    "seed": 1026110765,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Awakening"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-30T16:02:27.280273+00:00"
   }
 ]
