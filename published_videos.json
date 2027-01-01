@@ -1552,5 +1552,42 @@
       }
     ],
     "timestamp": "2026-12-31T16:10:18.029014+00:00"
+  },
+  {
+    "video_file": "GuitarSpheric_15min_20270101_161854.mp4",
+    "youtube_id": "0bzFJfMmI1E",
+    "youtube_url": "https://youtu.be/0bzFJfMmI1E",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Guitar & Piano | Elegy of the Northern Lights · Original Cinematic Guitar (1080p HD)",
+    "piece_title": "Elegy of the Northern Lights",
+    "seed": 1333575031,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Ascent"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Dusk"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Reverie"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2027-01-01T16:32:48.783937+00:00"
   }
 ]
